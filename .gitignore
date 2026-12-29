@@ -1,0 +1,12 @@
+.env
+*.env
+*.keystore
+*.jks
+*.apk
+*.idsig
+build/
+node_modules/
+__pycache__/
+.DS_Store
+*secret*
+*credential*
